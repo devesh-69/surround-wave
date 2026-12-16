@@ -9,6 +9,10 @@
 [![React + Three.js](https://img.shields.io/badge/UI-React%20%2B%20Three.js-18181b.svg)](frontend/)
 [![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20Windows-059669.svg)](#quick-start)
 
+<br/><br/>
+
+<img src="docs/screenshots/surround-wave-3d-spatial-audio-studio.png" alt="Surround Wave — AI 3D Surround Sound & Lossless 24-bit FLAC Studio UI in Harmonic Pulse Daylight Theme" width="100%" />
+
 </div>
 
 ---
