@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/types.ts","./src/api/client.ts","./src/audio/SpatialEngine.ts","./src/components/Logo.tsx","./src/components/Stage3D.tsx","./src/components/StemControls.tsx","./src/components/TransportBar.tsx","./src/components/WaveVisualizer.tsx","./src/themes/brandKits.ts"],"version":"5.7.3"}
